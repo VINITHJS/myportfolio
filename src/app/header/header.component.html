@@ -1,0 +1,49 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<div class="container-fluid">
+  <nav class="navbar navbar-expand-md  border-bottom py-3">
+    <div class="container-fluid">
+
+      <!-- Logo -->
+      <a class="navbar-brand text-light fw-bold" href="#"><i class="fa-solid fa-user me-2" style="color:#FF6B6B;"></i>Vinith JS</a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse"  data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Collapsible Content -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-md-0 text-center flex-md-row flex-column">
+          <li class="nav-item">
+            <a routerLink="/" class="nav-link text-light fw-bold">HOME</a>
+          </li>
+          <li class="nav-item">
+            <a routerLink="/about" class="nav-link text-light fw-bold">ABOUT</a>
+          </li>
+          <li class="nav-item">
+            <a routerLink="/services" class="nav-link text-light fw-bold">SERVICES</a>
+          </li>
+          <li class="nav-item">
+            <a routerLink="/contact" class="nav-link text-light fw-bold">CONTACT</a>
+          </li>
+          <li class="nav-item">
+            <a routerLink="/skills" class="nav-link text-light fw-bold">SKILLS</a>
+          </li>
+        </ul>
+
+  
+    <!-- Download CV Button -->
+<div class="ms-auto">
+  <button class="elementor-button download-button text-light fw-bold pt-3 btn btn-link text-decoration-none"
+          (click)="downloadCV()">
+    Download CV
+  </button>
+</div>
+
+
+      </div>
+
+    </div>
+  </nav>
+</div>
+

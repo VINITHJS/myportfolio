@@ -1,0 +1,27 @@
+
+.button-section{
+  background-color: #FF6B6B;
+}
+.text-section-1{
+  color: aqua;
+}
+.body-2{
+  background-color:#0A192F;
+  color: #FFFFFF;
+}
+.bouncing-dot {
+  width: 200px;
+  height: 100px;
+  background-color: #FF6B6B;
+  border-radius: 20px;
+  animation: bounce 1s infinite linear;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
